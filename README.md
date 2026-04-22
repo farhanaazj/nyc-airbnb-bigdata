@@ -1,4 +1,8 @@
-# 🛠️ Tech Stack
+# 📊 NYC Airbnb Price Prediction Using Big Data Analytics
+
+This project applies big data analytics and machine learning techniques to predict Airbnb listing prices in New York City. Using PySpark for scalable data processing and regression models for prediction, the study explores how factors such as neighbourhood, room type, host activity, and availability influence listing prices across New York City.
+
+## 🛠️ Tech Stack
 - Python
 - PySpark
 - Pandas, NumPy
@@ -6,10 +10,6 @@
 - Matplotlib, Seaborn
 - Tableau
 - Google Colab
-
-# 📊 NYC Airbnb Price Prediction Using Big Data Analytics
-
-This project applies big data analytics and machine learning techniques to predict Airbnb listing prices in New York City. Using PySpark for scalable data processing and regression models for prediction, the study explores how factors such as neighbourhood, room type, host activity, and availability influence listing prices across NYC.
 
 ## 📌 Project Objectives
 - Analyse NYC Airbnb dataset using PySpark for large-scale data processing
@@ -53,9 +53,21 @@ The project includes:
 - Model performance comparison across Linear Regression, Decision Tree, and Random Forest
 - Evaluation metrics: RMSE, MAE, and R² Score for each model
 - Random Forest identified as the best performing model based on evaluation metrics
-- Tableau dashboards created separately showing geographic distribution, neighbourhood pricing patterns, room-type comparisons, and review-based insights across NYC
+- Tableau dashboards created to visualise geographic distribution, neighbourhood pricing patterns, room-type comparisons, and review-based insights across NYC
 
 ## ▶️ How to Run the Notebook
 - Run on Google Colab (Recommended)
 - Open the notebook: https://colab.research.google.com/github/farhanaazj/nyc-airbnb-bigdata/blob/main/Nyc_Airbnb_BigDataAnalysis.ipynb
 - Click Runtime → Run All to execute all cells
+
+## 🔮 Future Work
+- Incorporate seasonal and time-based trends for better prediction  
+- Apply advanced feature engineering techniques  
+- Tune model parameters to improve prediction accuracy  
+- Explore more advanced machine learning models  
+- Integrate real-time Airbnb listing data for dynamic pricing analysis
+
+## 👩‍💻 Author
+Farhanaaz J
+
+Big Data Analytics and Data Visualisation - Academic Project
